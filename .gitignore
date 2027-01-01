@@ -10,3 +10,6 @@ node_modules
 # Misc
 .DS_Store
 .idea
+
+# Example build output
+examples/*/out
