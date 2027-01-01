@@ -11,6 +11,7 @@ Keep it small: plain HTML templates, one CSS file, and no client-side JavaScript
 - `src/_includes/`: `base.njk` (page shell), `post.njk` (post layout), `comments.njk` (giscus).
 - `src/posts/*.md`: posts. `posts.11tydata.js` sets their layout and `/posts/<slug>/` permalink.
 - `src/index.njk`, `src/about.njk`, `src/posts.njk`, `src/404.njk`: pages.
+- `examples/<name>/`: runnable code that accompanies posts. Outside `src/`, so it is not published.
 - `src/css/style.css`: all styles. Colors are CSS variables with a `prefers-color-scheme: dark` override.
 
 ### Conventions
